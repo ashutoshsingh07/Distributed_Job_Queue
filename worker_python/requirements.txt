@@ -1,0 +1,2 @@
+redis[hiredis]==5.1.0
+asyncpg==0.29.0
